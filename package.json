@@ -1,0 +1,13 @@
+
+{
+  "name": "minecraft-26-3-afk-bot",
+  "version": "1.0.0",
+  "description": "Minecraft 26.3 AFK bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@wp2508/mineflayer": "4.42.10"
+  }
+}
