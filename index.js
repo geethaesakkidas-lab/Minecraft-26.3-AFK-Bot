@@ -2,9 +2,9 @@
 const mineflayer = require('@wp2508/mineflayer');
 
 const config = {
-  host: process.env.MC_HOST,
-  port: Number(process.env.MC_PORT || 25565),
-  username: process.env.MC_USERNAME,
+  host: gamer1123.play.hosting,
+  port: 25924,
+  username: mc bot,
   auth: process.env.MC_AUTH || 'offline',
   version: '26.3'
 };
